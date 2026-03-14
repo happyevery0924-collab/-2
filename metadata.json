@@ -1,0 +1,5 @@
+{
+  "name": "Zodiac Sign Query System",
+  "description": "A zodiac sign query system that uses Gemini to provide daily fortunes and personality traits.",
+  "requestFramePermissions": []
+}
